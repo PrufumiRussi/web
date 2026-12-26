@@ -532,7 +532,7 @@
           imgEl.addEventListener("error", () => {
             const fallback = document.createElement("div");
             fallback.className = "img-placeholder";
-            fallback.innerHTML = `<strong>No se encontró D:\\Pagina Perfumes\\img\\${p.img}</strong><span>Verificá el archivo en img/</span>`;
+            fallback.innerHTML = `<strong>No se encontró ${IMG_FOLDER}${p.img}</strong><span>Revisá mayúsculas/extensión en GitHub</span>`;
             imgEl.replaceWith(fallback);
           });
         }
